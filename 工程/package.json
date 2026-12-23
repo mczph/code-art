@@ -1,0 +1,14 @@
+{
+  "dependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "ag-psd": "^34.2.8"
+  },
+  "name": "code-art",
+  "private": true,
+  "scripts": {
+    "build": "node build.js",
+    "test": "node timing.js && node check-previews.js",
+    "preview": "node test.js",
+    "cover": "node cover-4x3.js"
+  }
+}

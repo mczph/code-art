@@ -1,0 +1,12 @@
+node_modules/
+work/
+*.psd
+*.mp4
+*.flac
+*.wav
+.venv/
+__pycache__/
+*.log
+.env*
+.DS_Store
+Thumbs.db
